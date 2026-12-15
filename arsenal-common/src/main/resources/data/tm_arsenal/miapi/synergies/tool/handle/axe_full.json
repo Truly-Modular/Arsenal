@@ -34,7 +34,7 @@
                     }
                 }
             },
-            "durability": "[material.durability]* 0.5"
+            "durability2": "[material.durability]* 0.5"
         }
     }
 }
