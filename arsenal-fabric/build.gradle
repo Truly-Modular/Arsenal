@@ -45,19 +45,18 @@ configurations {
 dependencies {
     modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
     modApi "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
-    // Remove the next line if you don't want to depend on the API
     modApi "dev.architectury:architectury-fabric:${rootProject.architectury_version}"
 
-    //modApi("com.jamieswhiteshirt:reach-entity-attributes:$rootProject.fabric_reach_range_version")
-    //modApi ("maven.modrinth:modular-item-api:${rootProject.miapi_version}-fabric")
-    //implementation('org.mariuszgromada.math:MathParser.org-mXparser:4.4.2')
+    modApi("com.github.Truly-Modular.Modular-Item-API:Truly-Modular-miapi-fabric:${rootProject.miapi_version}")
 
-    modApi( "com.github.Truly-Modular.Modular-Item-API:Truly-Modular-miapi-fabric:${rootProject.miapi_version}")
+    common(project(path: ":arsenal-common", configuration: "namedElements")) {
+        transitive false
+    }
 
-    //common(project(path: ":arsenal-common", configuration: "namedElements")) { transitive false }
-    //shadowCommon(project(path: ":arsenal-common", configuration: "transformProductionFabric")) { transitive false }
+    shadowCommon(project(path: ":arsenal-common", configuration: "transformProductionFabric")) {
+        transitive false
+    }
 }
-
 processResources {
     inputs.property "version", project.version
 
