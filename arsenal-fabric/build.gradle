@@ -54,8 +54,8 @@ dependencies {
 
     modApi( "com.github.Truly-Modular.Modular-Item-API:Truly-Modular-miapi-fabric:${rootProject.miapi_version}")
 
-    common(project(path: ":arsenal-common", configuration: "namedElements")) { transitive false }
-    shadowCommon(project(path: ":arsenal-common", configuration: "transformProductionFabric")) { transitive false }
+    //common(project(path: ":arsenal-common", configuration: "namedElements")) { transitive false }
+    //shadowCommon(project(path: ":arsenal-common", configuration: "transformProductionFabric")) { transitive false }
 }
 
 processResources {
