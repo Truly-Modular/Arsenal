@@ -6,3 +6,4 @@
 - buffed greatsword damage
 - adjusted sword handle attackspeed scaling to promote the usage of rod handle materials
 - removed shields Better Combat attack.
+- fixed hammer giving attack range

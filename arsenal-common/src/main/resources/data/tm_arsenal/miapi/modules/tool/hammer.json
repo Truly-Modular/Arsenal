@@ -107,7 +107,7 @@
         },
         {
             "attribute": "miapi:generic.attack_range",
-            "value": "-0.5+[material.density]",
+            "value": "-0.5",
             "operation": "+",
             "slot": "mainhand"
         },
